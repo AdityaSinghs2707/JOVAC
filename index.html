@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+
+    <h2>Feedback Form</h2>
+
+    <form>
+        City:
+        <input type="text" id="city">
+        <br><br>
+
+        Course:
+        <input type="text" id="course">
+        <br><br>
+
+        <button type="button" onclick="validateForm()">
+            Submit
+        </button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        function validateForm() {
+            let city = document.getElementById("city").value;
+            let course = document.getElementById("course").value;
+
+            if (city == "" || course == "") {
+                document.getElementById("message").innerHTML =
+                    "Please complete all fields";
+            } else {
+                document.getElementById("message").innerHTML =
+                    "Feedback submitted successfully";
+            }
+        }
+    </script>
+
+</body>
+</html>
